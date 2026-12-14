@@ -1,0 +1,9 @@
+.conda_env/
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+.streamlit/secrets.toml
+*.faiss
+*.pkl
